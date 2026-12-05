@@ -1,0 +1,14 @@
+body {
+  background: lightyellow;
+  font-family: Arial;
+}
+
+h1 {
+  color: purple;
+  text-align: center;
+}
+
+li {
+  color: darkblue;
+  font-size: 20px;
+}
